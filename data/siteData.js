@@ -472,6 +472,718 @@ export const PROJECTS = [
     ]
   },
   {
+    slug: "emiron-tech",
+    title: "Emiron Tech",
+    subtitle: "Empowering Brands with Creativity — Full Tech Brand Identity & Product Ecosystem",
+    description: "A bold, forward-moving brand identity for Emiron Tech — built around an iconic double-arrow progress mark, deep Burgundy (#7B0425) & Obsidian contrast, geometric Poppins typography, and cohesive physical-to-digital applications across hardware, exhibitions, apparel, and print.",
+    category: "Brand Identity",
+    tags: ["Brand Identity", "Tech Branding", "Guidelines & Mockups"],
+    client: "Emiron Tech",
+    year: "2025",
+    metric: "18 Visual Boards",
+    metricLabel: "Identity System",
+    image: "/emiron%20tech/slide%20(1).png",
+    images: [
+      "/emiron%20tech/slide%20(1).png",
+      "/emiron%20tech/slide%20(2).png",
+      "/emiron%20tech/slide%20(3).png",
+      "/emiron%20tech/slide%20(4).png",
+      "/emiron%20tech/slide%20(5).png",
+      "/emiron%20tech/slide%20(6).png",
+      "/emiron%20tech/slide%20(7).png",
+      "/emiron%20tech/slide%20(8).png",
+      "/emiron%20tech/slide%20(9).png",
+      "/emiron%20tech/slide%20(10).png",
+      "/emiron%20tech/slide%20(11).png",
+      "/emiron%20tech/slide%20(12).png",
+      "/emiron%20tech/slide%20(13).png",
+      "/emiron%20tech/slide%20(14).png",
+      "/emiron%20tech/slide%20(15).png",
+      "/emiron%20tech/slide%20(16).png",
+      "/emiron%20tech/slide%20(17).png",
+      "/emiron%20tech/slide%20(18).png"
+    ],
+    palette: [
+      { name: "Burgundy", hex: "#7B0425", lightText: true },
+      { name: "Black", hex: "#000000", lightText: true },
+      { name: "Mist", hex: "#F1F1F1", lightText: false },
+      { name: "White", hex: "#FFFFFF", lightText: false }
+    ],
+    gallery: [
+      {
+        src: "/emiron%20tech/slide%20(2).png",
+        title: "Brand Overview & Strategy",
+        caption: "Defining Emiron Tech's mission, core values, and warm yet direct technical brand personality.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/emiron%20tech/slide%20(3).png",
+        title: "Logo Construction Grid",
+        caption: "Geometric grid geometry using stroke-width proportions (3d) for crisp mathematical balance.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(4).png",
+        title: "Wordmark & Double Arrow Mark",
+        caption: "Friendly rounded typography paired with two stepped forward arrows signaling momentum and progress.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(5).png",
+        title: "Logo Color Variations",
+        caption: "Full colour, white on burgundy, white on black, and black on mist lockups for universal contrast.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(6).png",
+        title: "Clear Space & Safe Zone",
+        caption: "Strict 1u margin spacing rules maintaining visual clarity across all digital and print placements.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(7).png",
+        title: "Official Colour Palette",
+        caption: "Rich Burgundy (#7B0425) anchored by pure Black, clean Mist, and crisp White surfaces.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(8).png",
+        title: "Typography — Poppins",
+        caption: "Geometric Poppins Bold for commanding headlines and Regular for approachable body copy.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(9).png",
+        title: "Dynamic Brand Patterns",
+        caption: "Modular double-arrow repeat systems in tonal burgundy, outline linework, and light-grid variations.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/emiron%20tech/slide%20(10).png",
+        title: "Multi-Surface Brand Touchpoints",
+        caption: "Office wall signage, mechanical keycap, mobile splash screen, and textured dual-tone business cards.",
+        section: "Hardware & Digital",
+        span: "wide"
+      },
+      {
+        src: "/emiron%20tech/slide%20(12).png",
+        title: "Anodized Portable SSD Hardware",
+        caption: "Brushed burgundy aluminum external drive laser-etched with the double-arrow emblem.",
+        section: "Hardware & Digital",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(17).png",
+        title: "Brushed Metal Studio Headphones",
+        caption: "Radial-brushed burgundy earcup finish paired with precision metallic double-arrow mark.",
+        section: "Hardware & Digital",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(16).png",
+        title: "Workstation Digital Display",
+        caption: "Clean gradient brand splash showcased on studio laptops over matching burgundy felt desk pads.",
+        section: "Hardware & Digital",
+        span: "wide"
+      },
+      {
+        src: "/emiron%20tech/slide%20(11).png",
+        title: "Trade Show Exhibition Booth",
+        caption: "Architectural fluted-burgundy pavilion with illuminated curved header and sleek demo counters.",
+        section: "Events, Apparel & Print",
+        span: "wide"
+      },
+      {
+        src: "/emiron%20tech/slide%20(13).png",
+        title: "Crew Access Badge & Lanyard",
+        caption: "Event staff credential pass featuring diagonal tonal grooves and woven burgundy lanyard.",
+        section: "Events, Apparel & Print",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(15).png",
+        title: "Embroidered Heavyweight Hoodie",
+        caption: "High-density white stitched double-arrow crest on rich heavyweight burgundy fleece.",
+        section: "Events, Apparel & Print",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(18).png",
+        title: "Thread-Bound Studio Notebook",
+        caption: "Exposed burgundy spine binding paired with halftone wave graphics for engineering sprints.",
+        section: "Events, Apparel & Print",
+        span: "half"
+      },
+      {
+        src: "/emiron%20tech/slide%20(14).png",
+        title: "Branded Studio Fleet Van",
+        caption: "Clean white utility vehicle anchored by a bold burgundy lower trim and full side lockup.",
+        section: "Events, Apparel & Print",
+        span: "half"
+      }
+    ],
+    featured: true,
+    challenge: "Emiron Tech needed a distinctive tech agency identity that felt warm, human, and unmistakable rather than falling into generic blue corporate clichés.",
+    solution: "We built a confident Burgundy & Black identity system centered on an upward double-arrow symbol, geometric construction grids, Poppins typography, and cohesive hardware-to-exhibition applications.",
+    results: [
+      "Complete 18-board brand book covering construction, color, type & patterns",
+      "Distinctive Burgundy & Black tech aesthetic engineered for digital & physical hardware",
+      "Unified brand rollouts spanning booths, custom hardware, apparel & fleet"
+    ]
+  },
+  {
+    slug: "cross-knot",
+    title: "Cross Knot",
+    subtitle: "Luxury Fashion Label — Editorial Monogram, Garment Craft & Boutique Packaging",
+    description: "A quietly confident luxury fashion identity for Cross Knot — sculpted around the tension between sharp tailoring and soft silk drape, featuring an interlocking reversed-C & K monogram, Cormorant Garamond editorial typography, warm stone & ivory neutrals, and couture garment hardware.",
+    category: "Brand Identity",
+    tags: ["Luxury Fashion", "Monogram Design", "Packaging & Apparel"],
+    client: "Cross Knot Fashion House",
+    year: "2025",
+    metric: "20 Couture Boards",
+    metricLabel: "Fashion Identity",
+    image: "/cross%20knot/slide%20(1).png",
+    images: [
+      "/cross%20knot/slide%20(1).png",
+      "/cross%20knot/slide%20(8).png",
+      "/cross%20knot/slide%20(9).png",
+      "/cross%20knot/slide%20(10).png",
+      "/cross%20knot/slide%20(11).png",
+      "/cross%20knot/slide%20(12).png",
+      "/cross%20knot/slide%20(13).png",
+      "/cross%20knot/slide%20(14).png",
+      "/cross%20knot/slide%20(2).png",
+      "/cross%20knot/slide%20(4).png",
+      "/cross%20knot/slide%20(5).png",
+      "/cross%20knot/slide%20(7).png",
+      "/cross%20knot/slide%20(16).png",
+      "/cross%20knot/slide%20(19).png",
+      "/cross%20knot/slide%20(3).png",
+      "/cross%20knot/slide%20(6).png",
+      "/cross%20knot/slide%20(15).png",
+      "/cross%20knot/slide%20(17).png",
+      "/cross%20knot/slide%20(18).png",
+      "/cross%20knot/slide%20(20).png"
+    ],
+    palette: [
+      { name: "Ink", hex: "#000000", lightText: true },
+      { name: "Charcoal", hex: "#34322F", lightText: true },
+      { name: "Stone", hex: "#D2CAC0", lightText: false },
+      { name: "Ivory", hex: "#F5F2EC", lightText: false }
+    ],
+    gallery: [
+      {
+        src: "/cross%20knot/slide%20(8).png",
+        title: "Brand Philosophy & Editorial Tone",
+        caption: "A clothing label built around the contrast between a sharp cut and a soft drape.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/cross%20knot/slide%20(9).png",
+        title: "Optical Monogram Construction Grid",
+        caption: "Circular optical arcs tracing the reversed 'C' spine seamlessly into the rising arms of the 'K'.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(10).png",
+        title: "Monogram & Spaced Wordmark",
+        caption: "Sculptural standalone monogram for garment hardware paired with wide-tracked editorial lettering.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(11).png",
+        title: "Monochrome Logo Variations",
+        caption: "Single-colour precision across White, Ink Black, warm Ivory, and rich Charcoal grounds.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(12).png",
+        title: "Clear Space & Proportion Rules",
+        caption: "Minimum 1x margin standards keeping seams, folds, and trims clear of the brand mark.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(13).png",
+        title: "Refined Neutral Colour Palette",
+        caption: "Ink (#000000) and White anchored by tactile Charcoal (#34322F), Stone (#D2CAC0), and Ivory (#F5F2EC).",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(14).png",
+        title: "Typography — Cormorant Garamond & DM Sans",
+        caption: "Expressive high-contrast serif headlines balanced with clean functional garment labeling.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(2).png",
+        title: "Half-Drop Monogram Repeat",
+        caption: "Offset upright monogram pattern engineered for silk linings, scarves, and tissue paper.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/cross%20knot/slide%20(4).png",
+        title: "Woven Cotton Neck Label",
+        caption: "Textured ivory herringbone woven interior label stitched cleanly into knitwear collars.",
+        section: "Garment Craft & Hardware",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(5).png",
+        title: "Cast Antiqued Metal Button",
+        caption: "Bespoke raised-relief brushed brass hardware bringing quiet luxury to outerwear & denim.",
+        section: "Garment Craft & Hardware",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(7).png",
+        title: "Embroidered Poplin Shirt Cuff",
+        caption: "Subtle black satin-stitch monogram placement accentuating architectural shirt cuffs.",
+        section: "Garment Craft & Hardware",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(16).png",
+        title: "Debossed Full-Grain Leather Patch",
+        caption: "Deep blind-debossed black leather waistband label stitched on natural twill trousers.",
+        section: "Garment Craft & Hardware",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(19).png",
+        title: "Jacquard Silk Monogram Lining",
+        caption: "Tonal woven jacquard silk fabric elevating the interior finish of tailored coats.",
+        section: "Garment Craft & Hardware",
+        span: "wide"
+      },
+      {
+        src: "/cross%20knot/slide%20(3).png",
+        title: "Editorial Packaging & Lookbook Suite",
+        caption: "Coordinated thank-you cards, wooden coat hangers, linen lookbooks, and tissue seal stickers.",
+        section: "Boutique & Packaging",
+        span: "wide"
+      },
+      {
+        src: "/cross%20knot/slide%20(6).png",
+        title: "Dual-Layer Matte Swing Tag",
+        caption: "Heavy black & stone cotton hang tags suspended from braided black cord.",
+        section: "Boutique & Packaging",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(15).png",
+        title: "Structured Boutique Shopping Bag",
+        caption: "Textured ivory paper retail carrier with black twisted-rope handles and crisp monogram print.",
+        section: "Boutique & Packaging",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(17).png",
+        title: "Breathable Tailored Garment Cover",
+        caption: "Matte black cotton suit bag designed to protect flagship outerwear in-store and in transit.",
+        section: "Boutique & Packaging",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(18).png",
+        title: "Textured Ivory Gift Box",
+        caption: "Rigid presentation box paired with woven black grosgrain ribbon for online luxury unboxing.",
+        section: "Boutique & Packaging",
+        span: "half"
+      },
+      {
+        src: "/cross%20knot/slide%20(20).png",
+        title: "Flagship Boutique Blade Sign",
+        caption: "Architectural matte black exterior signage mounted on limestone storefront facade.",
+        section: "Boutique & Packaging",
+        span: "wide"
+      }
+    ],
+    featured: true,
+    challenge: "Cross Knot needed an unmistakable fashion monogram that felt timeless enough to live on cast metal buttons and woven neck labels while commanding presence on flagship boutiques.",
+    solution: "We sculpted an interlocking reversed-C & K emblem rooted in optical geometry, paired with Cormorant Garamond, refined stone/ivory neutrals, and bespoke textile-to-boutique collateral.",
+    results: [
+      "Timeless interlocking monogram crafted for micro-embroidery, metal casting & signage",
+      "Cohesive 20-board couture identity spanning labels, jacquard silk, boxes & storefronts",
+      "Elevated retail unboxing and tactile garment finishing across every touchpoint"
+    ]
+  },
+  {
+    slug: "malay",
+    title: "MALAY",
+    subtitle: "Premium Shoe Care Products — Heritage Craft Identity & Tactile Packaging",
+    description: "An heirloom-inspired brand identity for MALAY Premium Shoe Care Products — celebrating the ritual of fine leather care through an iconic crossing-arches 'M' emblem, Champagne Gold (#D8B77E) & Carbon Black contrast, Bodoni Moda serif elegance, and tactile tins, walnut brushes, and leather travel kits.",
+    category: "Brand Identity",
+    tags: ["Luxury Packaging", "Brand Identity", "Product Craft"],
+    client: "MALAY Shoe Care",
+    year: "2025",
+    metric: "19 Luxury Boards",
+    metricLabel: "Packaging & Identity",
+    image: "/Malay/slide%20(1).png",
+    images: [
+      "/Malay/slide%20(1).png",
+      "/Malay/slide%20(2).png",
+      "/Malay/slide%20(3).png",
+      "/Malay/slide%20(4).png",
+      "/Malay/slide%20(5).png",
+      "/Malay/slide%20(6).png",
+      "/Malay/slide%20(7).png",
+      "/Malay/slide%20(14).png",
+      "/Malay/slide%20(8).png",
+      "/Malay/slide%20(16).png",
+      "/Malay/slide%20(11).png",
+      "/Malay/slide%20(18).png",
+      "/Malay/slide%20(19).png",
+      "/Malay/slide%20(13).png",
+      "/Malay/slide%20(9).png",
+      "/Malay/slide%20(10).png",
+      "/Malay/slide%20(12).png",
+      "/Malay/slide%20(17).png",
+      "/Malay/slide%20(20).png"
+    ],
+    palette: [
+      { name: "Carbon Black", hex: "#151515", lightText: true },
+      { name: "Champagne Gold", hex: "#D8B77E", lightText: false },
+      { name: "Espresso", hex: "#452B20", lightText: true },
+      { name: "Ivory", hex: "#F6F0E5", lightText: false }
+    ],
+    gallery: [
+      {
+        src: "/Malay/slide%20(2).png",
+        title: "Brand Overview — The Care Ritual",
+        caption: "Drawing inspiration from heritage shoemaking tools, wooden brushes, and brass-rimmed polish tins.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Malay/slide%20(3).png",
+        title: "Construction Grid — The Arches",
+        caption: "Symmetrical curved geometry joining two crossing arches into a refined architectural 'M' emblem.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(4).png",
+        title: "Logo Anatomy & Lockups",
+        caption: "Stacked vertical lockup for lids and display cards alongside a wide horizontal signature.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(5).png",
+        title: "Heritage Colour Variations",
+        caption: "Champagne on black, black on champagne, black on ivory, and white on rich espresso brown.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(6).png",
+        title: "Clear Space & Engraving Marks",
+        caption: "Compact lid logos and standalone arch symbols engineered for wood burning and brass engraving.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(7).png",
+        title: "Typography — Bodoni Moda & Manrope",
+        caption: "Editorial serif poise for collection titles paired with clean Manrope care instructions.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(14).png",
+        title: "Material-Inspired Colour Palette",
+        caption: "Carbon Black (#151515), Champagne Gold (#D8B77E), Espresso leather (#452B20), and warm Ivory (#F6F0E5).",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(8).png",
+        title: "Arch Repeat Crest Pattern",
+        caption: "Mirrored double-arch lattice framing a delicate center diamond for tissue paper and box linings.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Malay/slide%20(16).png",
+        title: "Brass-Rimmed Wax Polish Tin",
+        caption: "Matte black butterfly-clasp polish tin accented with brushed brass rim and gold foil print.",
+        section: "Product Packaging",
+        span: "wide"
+      },
+      {
+        src: "/Malay/slide%20(11).png",
+        title: "Water-Repellent Protector Spray",
+        caption: "Matte black cylindrical atomizer showcasing hydrophobic protection with crisp champagne emblem.",
+        section: "Product Packaging",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(18).png",
+        title: "Sneaker Foam Cleaner & Brush",
+        caption: "Brass-collared foaming pump bottle paired with a natural bristle wood-block cleaning brush.",
+        section: "Product Packaging",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(19).png",
+        title: "Leather Conditioning Cream Jar",
+        caption: "Heavyweight clear glass apothecary jar topped with a ribbed matte black champagne-stamped lid.",
+        section: "Product Packaging",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(13).png",
+        title: "Signature Complete Care Gift Box",
+        caption: "Rigid presentation box housing brass wax tin, walnut horsehair brush, and conditioning pump.",
+        section: "Product Packaging",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(9).png",
+        title: "Velour Drawstring Shoe Bag",
+        caption: "Plush matte black travel dust bag printed with metallic champagne gold MALAY crest.",
+        section: "Craft Tools & Accessories",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(10).png",
+        title: "Embroidered Flannel Buffing Cloth",
+        caption: "Soft ivory stitched polishing cloth featuring dark espresso satin embroidery.",
+        section: "Craft Tools & Accessories",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(12).png",
+        title: "Full-Grain Leather Travel Roll",
+        caption: "Blind-debossed espresso leather tool roll fitted for dauber brushes and a solid brass shoehorn.",
+        section: "Craft Tools & Accessories",
+        span: "wide"
+      },
+      {
+        src: "/Malay/slide%20(17).png",
+        title: "Engraved Walnut Horsehair Brush",
+        caption: "Deep laser-engraved arch emblem set into oiled solid walnut with natural horsehair bristles.",
+        section: "Craft Tools & Accessories",
+        span: "half"
+      },
+      {
+        src: "/Malay/slide%20(20).png",
+        title: "Branded Aromatic Cedar Shoe Trees",
+        caption: "Brass-tube split-toe red cedar shoe trees branded with the signature crossing-arch mark.",
+        section: "Craft Tools & Accessories",
+        span: "half"
+      }
+    ],
+    featured: true,
+    challenge: "Shoe care packaging often looks utilitarian and dated; MALAY sought an elevated luxury identity worthy of bespoke leather footwear and modern sneaker collections alike.",
+    solution: "We crafted an architectural crossing-arches 'M' emblem and paired Carbon Black, Champagne Gold, and Espresso across custom brass tins, apothecary jars, engraved walnut tools, and leather rolls.",
+    results: [
+      "Heirloom-grade packaging identity across 19+ boards & physical product SKUs",
+      "Iconic arch emblem optimized for gold foil, wood laser-engraving & leather debossing",
+      "Seamless material storytelling linking walnut, brass, full-grain leather & glass"
+    ]
+  },
+  {
+    slug: "blank-slate",
+    title: "BlankSlate Technology",
+    subtitle: "Hands-On Tech Training Institute — Architectural Brand System & Campus Identity",
+    description: "A crisp, minimalist visual identity for BlankSlate Technology — built around an open architectural frame where ideas take shape, combining bold weight contrast, Jost & Inter typography, a disciplined monochrome graphite palette, and modern campus, LMS, and student kit applications.",
+    category: "Brand Identity",
+    tags: ["Brand Identity", "EdTech Branding", "Campus & UI"],
+    client: "BlankSlate Technology",
+    year: "2025",
+    metric: "20 Identity Boards",
+    metricLabel: "Tech Institute System",
+    image: "/blank%20slate/slide%20(1).png",
+    images: [
+      "/blank%20slate/slide%20(1).png",
+      "/blank%20slate/slide%20(2).png",
+      "/blank%20slate/slide%20(3).png",
+      "/blank%20slate/slide%20(4).png",
+      "/blank%20slate/slide%20(5).png",
+      "/blank%20slate/slide%20(6).png",
+      "/blank%20slate/slide%20(7).png",
+      "/blank%20slate/slide%20(8).png",
+      "/blank%20slate/slide%20(9).png",
+      "/blank%20slate/slide%20(10).png",
+      "/blank%20slate/slide%20(11).png",
+      "/blank%20slate/slide%20(14).png",
+      "/blank%20slate/slide%20(15).png",
+      "/blank%20slate/slide%20(18).png",
+      "/blank%20slate/slide%20(20).png",
+      "/blank%20slate/slide%20(12).png",
+      "/blank%20slate/slide%20(13).png",
+      "/blank%20slate/slide%20(16).png",
+      "/blank%20slate/slide%20(17).png",
+      "/blank%20slate/slide%20(19).png"
+    ],
+    palette: [
+      { name: "Black", hex: "#000000", lightText: true },
+      { name: "Graphite", hex: "#202226", lightText: true },
+      { name: "Slate Grey", hex: "#6D6F73", lightText: true },
+      { name: "Mist", hex: "#E7E8EB", lightText: false }
+    ],
+    gallery: [
+      {
+        src: "/blank%20slate/slide%20(2).png",
+        title: "Brand Overview — A Blank Slate",
+        caption: "A hands-on tech training institute where every project starts with a question and ends with something real.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/blank%20slate/slide%20(3).png",
+        title: "Architectural Logo Grid",
+        caption: "Precision alignment locking the open slate frame cleanly to the vertical strokes of 'l' and 't'.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(4).png",
+        title: "Primary Logo & Framed 'B' Mark",
+        caption: "Heavy 'Blank' and light 'Slate' breaking through the frame, distilled into a compact framed 'B' icon.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(5).png",
+        title: "Monochrome Logo Variations",
+        caption: "Original dual-tone on white alongside crisp single-colour black, white, and graphite treatments.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(6).png",
+        title: "Clear Space Guidelines",
+        caption: "1x protective margin derived from the cap height of 'T' in Technology for clutter-free placement.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(7).png",
+        title: "Monochrome Colour System",
+        caption: "Black (#000000), Graphite (#202226), Slate Grey (#6D6F73), Mist (#E7E8EB), and White keep coursework readable.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(8).png",
+        title: "Typography — Jost & Inter",
+        caption: "Geometric Jost headlines ('Build your first app.') paired with crystal-clear Inter lesson interfaces.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(9).png",
+        title: "Modular Frame Repeat Pattern",
+        caption: "Four-part stepped frame tile system built for folders, fabrics, and notebook endpapers.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/blank%20slate/slide%20(10).png",
+        title: "Brand Touchpoints Collage",
+        caption: "Custom framed 'B' keycap, cotton business cards, brushed steel flask, and studio glass door decal.",
+        section: "Campus & Digital",
+        span: "wide"
+      },
+      {
+        src: "/blank%20slate/slide%20(11).png",
+        title: "Dimensional Exterior Facade Sign",
+        caption: "Raised matte charcoal & slate lettering mounted prominently over the campus entrance.",
+        section: "Campus & Digital",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(14).png",
+        title: "Modern Coding Studio & Classroom",
+        caption: "High-contrast wall presentation display anchoring live instructor-led engineering labs.",
+        section: "Campus & Digital",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(15).png",
+        title: "Student Course Portal Interface",
+        caption: "Distraction-free monochrome LMS UI tracking Web Design and Python course progress.",
+        section: "Campus & Digital",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(18).png",
+        title: "City Transit Campaign Poster",
+        caption: "Illuminated night bus-stop poster showcasing 'Build your first app.' with geometric glass architecture.",
+        section: "Campus & Digital",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(20).png",
+        title: "Keynote & Demo Day Stage",
+        caption: "Commanding widescreen dark stage backdrop for student showcases and tech talks.",
+        section: "Campus & Digital",
+        span: "wide"
+      },
+      {
+        src: "/blank%20slate/slide%20(12).png",
+        title: "Student Tech Backpack",
+        caption: "Structured matte black laptop backpack screen-printed with crisp white institute wordmark.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(13).png",
+        title: "NFC Student Access Pass",
+        caption: "Contactless campus credential card with crisp monochrome student strip and woven lanyard.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(16).png",
+        title: "Spiral Wireframing Notebook",
+        caption: "Heavy matte black cover spiral sketchbook designed for UI sketches and code notes.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(17).png",
+        title: "Embroidered Framed 'B' Hoodie",
+        caption: "Raised white satin-stitch compact monogram embroidered on heavyweight charcoal fleece.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/blank%20slate/slide%20(19).png",
+        title: "Embossed Certificate of Completion",
+        caption: "Textured archival graduation certificate with blind-embossed seal housed in a black presentation folder.",
+        section: "Student Kit & Merchandise",
+        span: "wide"
+      }
+    ],
+    featured: true,
+    challenge: "BlankSlate Technology wanted an ultra-clean, distraction-free architectural identity reflecting clarity, discipline, and hands-on coding craft without noisy visual clutter.",
+    solution: "We designed an open-frame wordmark and compact 'B' emblem anchored in a refined Black, Graphite, and Mist monochrome palette — extending effortlessly from LMS screens to certificates and campus facades.",
+    results: [
+      "Complete 20-board monochrome brand identity tailored for modern tech education",
+      "Distraction-free Jost & Inter typography system engineered for code & course UI",
+      "Cohesive student experience spanning NFC IDs, backpacks, certificates & demo stages"
+    ]
+  },
+  {
     slug: "orbital-bank",
     title: "Orbital Bank",
     subtitle: "Next-gen Autonomous Financial Intelligence",
