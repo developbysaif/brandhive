@@ -200,55 +200,275 @@ export const SERVICES = [
 
 export const PROJECTS = [
   {
-    slug: "atlas-technologies",
-    title: "Atlas Technologies",
-    subtitle: "3x Faster Deployments, 40+ Enterprise Teams",
-    description: "Reimagining enterprise cloud server management through an ultra-fast, clutter-free dashboard and documentation hub.",
-    category: "Web Design",
-    tags: ["UX Design", "Web Design"],
-    client: "Atlas Technologies",
+    slug: "finlytics",
+    title: "Brandhive Visual Identity",
+    subtitle: "Complete Brand Identity System, Custom Typography & Real-World Mockups",
+    description: "A bold, unmistakable visual identity crafted for Brandhive.creatives — built around a custom geometric 'B' monogram, architectural typography, high-contrast obsidian black, and signature Brandhive gold (#F6C53C) across stationery, packaging, apparel, signage, and fleet touchpoints.",
+    category: "Brand Identity",
+    tags: ["Brand Identity", "Logo Design", "Mockups & Print"],
+    client: "Brandhive.creatives",
     year: "2025",
-    metric: "3x Faster Deployments",
-    metricLabel: "Faster Deployments",
-    image: "/images/hero-device.jpg",
+    metric: "14+ Brand Touchpoints",
+    metricLabel: "Identity System",
+    image: "/Brandhive%20Logo%20&%20Mockups/project%20thubnail.png",
     images: [
-      "/images/hero-device.jpg",
-      "/images/project-sensor.jpg",
-      "/images/services-light.jpg"
+      "/Brandhive%20Logo%20&%20Mockups/project%20thubnail.png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(1).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(2).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(13).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(4).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(6).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(8).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(10).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(11).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(5).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(7).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(3).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(12).png",
+      "/Brandhive%20Logo%20&%20Mockups/slide%201%20(9).png"
+    ],
+    palette: [
+      { name: "Obsidian", hex: "#0D0D0D", lightText: true },
+      { name: "Brandhive Gold", hex: "#F6C53C", lightText: false },
+      { name: "Honey Amber", hex: "#F2A900", lightText: false },
+      { name: "Pure White", hex: "#FFFFFF", lightText: false }
+    ],
+    gallery: [
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(1).png",
+        title: "Typography Anatomy",
+        caption: "Custom letterform details featuring curved shoulders, double-storey 'a', tall ascenders, and open apertures.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(2).png",
+        title: "Monogram Bézier Construction",
+        caption: "Precision vector geometry balancing a sharp taper with an organic rounded terminal in the signature 'B' mark.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(13).png",
+        title: "Complete Stationery System",
+        caption: "Coordinated print suite spanning letterhead, presentation folder, matte black envelopes, and business cards.",
+        section: "Stationery & Packaging",
+        span: "wide"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(4).png",
+        title: "Tactile Dual-Tone Business Cards",
+        caption: "Heavyweight cotton stock pairing deep matte black wordmarks with vibrant gold monogram backs.",
+        section: "Stationery & Packaging",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(6).png",
+        title: "Debossed Linen Notebook",
+        caption: "Golden textured cloth hardcover with deep blind-debossed 'B' icon for studio strategy sessions.",
+        section: "Stationery & Packaging",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(8).png",
+        title: "Luxury Rigid Presentation Box",
+        caption: "Matte black structural unboxing experience lined with signature Brandhive gold edge detailing.",
+        section: "Stationery & Packaging",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(10).png",
+        title: "Ceramic Studio Mug",
+        caption: "Glossy golden ceramic drinkware with bold black emblem crafted for studio hospitality.",
+        section: "Stationery & Packaging",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(11).png",
+        title: "Crew Lanyard & Access Pass",
+        caption: "High-visibility matte black & gold crew badge designed for events, shoots, and agency launches.",
+        section: "Merchandise & Apparel",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(5).png",
+        title: "Heavy Canvas Monogram Tote",
+        caption: "Statement everyday merchandise featuring an oversized black 'B' emblem on woven gold canvas.",
+        section: "Merchandise & Apparel",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(7).png",
+        title: "3D Embroidered Twill Cap",
+        caption: "High-density white satin-stitch monogram on washed matte black cotton headwear.",
+        section: "Merchandise & Apparel",
+        span: "wide"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(3).png",
+        title: "Architectural Blade Signage",
+        caption: "Dimensional matte black exterior blade sign with crisp white & gold raised lettering.",
+        section: "Signage & Environmental",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(12).png",
+        title: "Studio Entrance Glass Decal",
+        caption: "Minimalist frosted & solid vinyl storefront treatment welcoming clients into the agency.",
+        section: "Signage & Environmental",
+        span: "half"
+      },
+      {
+        src: "/Brandhive%20Logo%20&%20Mockups/slide%201%20(9).png",
+        title: "Studio Fleet Branding",
+        caption: "Stealth matte black utility van accented with clean wordmark lockup and golden rocker stripe.",
+        section: "Signage & Environmental",
+        span: "wide"
+      }
     ],
     featured: true,
-    challenge: "Managing thousands of microservices caused cognitive overload for DevOps engineers.",
-    solution: "We structured a modular command-bar UX, clean dark status indicators, and keyboard-first shortcut navigation.",
+    challenge: "Creating a signature agency identity bold enough to command instant recall in a saturated creative market while remaining crisp and versatile from 16px favicons to architectural signage.",
+    solution: "We engineered a distinctive dual-tone wordmark anchored by a sculpted 'B' monogram, combining razor-sharp tapers with organic curves, unified across stationery, packaging, apparel, and environmental mockups.",
     results: [
-      "68% reduction in engineer configuration errors",
-      "3x faster cluster deployment speed",
-      "Adopted by 40+ Fortune 500 engineering teams within 3 months"
+      "100% cohesive brand system spanning 14+ physical & digital touchpoints",
+      "Instant visual recall powered by high-contrast Obsidian & Gold palette",
+      "Scalable vector mark engineered for print, embroidery, 3D signage & web"
     ]
   },
   {
-    slug: "finlytics",
-    title: "Finlytics",
-    subtitle: "Live in 27 days, 1,200+ early users",
-    description: "Elevating real-time behavioral data intelligence through sleek interactive dashboards and conversion-focused web architecture.",
-    category: "Fintech",
-    tags: ["UI Design", "Branding"],
-    client: "Finlytics Inc.",
+    slug: "atlas-technologies",
+    title: "Skills Tab Institute",
+    subtitle: "Educational Visual Identity, Monogram System & Campus Brand Experience",
+    description: "A dynamic, future-ready brand identity for Skills Tab Institute — uniting the three initials S, T, and i into a single interlocking ribbon monogram paired with Montserrat typography, a confident Navy & Vermilion palette, and full campus-wide print, apparel, and digital applications.",
+    category: "Brand Identity",
+    tags: ["Visual Identity", "Education Branding", "Brand System"],
+    client: "Skills Tab Institute",
     year: "2025",
-    metric: "Live in 27 days, 1,200+ early users",
-    metricLabel: "Engagement",
-    image: "/images/project-sensor.jpg",
+    metric: "Full Campus Rollout",
+    metricLabel: "Brand Identity",
+    image: "/Skills%20Tab%20Institue/cover.png",
     images: [
-      "/images/project-sensor.jpg",
-      "/images/hero-device.jpg",
-      "/images/project-stylus.jpg"
+      "/Skills%20Tab%20Institue/cover.png",
+      "/Skills%20Tab%20Institue/slide%20(2).png",
+      "/Skills%20Tab%20Institue/slide%20(3).png",
+      "/Skills%20Tab%20Institue/slide%20(5).png",
+      "/Skills%20Tab%20Institue/slide%20(7).png",
+      "/Skills%20Tab%20Institue/slide%20(1).png",
+      "/Skills%20Tab%20Institue/slide%20(11).png",
+      "/Skills%20Tab%20Institue/slide%20(4).png",
+      "/Skills%20Tab%20Institue/slide%20(6).png",
+      "/Skills%20Tab%20Institue/slide%20(8).png",
+      "/Skills%20Tab%20Institue/slide%20(9).png",
+      "/Skills%20Tab%20Institue/slide%20(10).png",
+      "/Skills%20Tab%20Institue/slide%20(13).png",
+      "/Skills%20Tab%20Institue/slide%20(14).png"
+    ],
+    palette: [
+      { name: "Ink", hex: "#0C1C3B", lightText: true },
+      { name: "Navy", hex: "#102444", lightText: true },
+      { name: "Vermilion", hex: "#ED432D", lightText: true },
+      { name: "Crimson", hex: "#B21938", lightText: true }
+    ],
+    gallery: [
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(2).png",
+        title: "Three Initials, One Mark",
+        caption: "A single ribbon folds seamlessly from the S into the T, while the dotted 'i' completes the iconic hexagonal silhouette.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(3).png",
+        title: "Responsive Logo Lockups",
+        caption: "Horizontal primary wordmark, stacked vertical arrangement, and standalone symbol built for flexible scaling.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(5).png",
+        title: "Typography — Montserrat",
+        caption: "Pairing geometric Montserrat ExtraBold headlines with spacious Montserrat Medium subtitles for modern legibility.",
+        section: "Brand Identity System",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(7).png",
+        title: "Brand Color Architecture",
+        caption: "Authoritative deep blues (Ink, Navy, Midnight, Blue) energized by bold Vermilion, Flame, and Crimson highlights.",
+        section: "Brand Identity System",
+        span: "wide"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(1).png",
+        title: "Campus Reception 3D Signage",
+        caption: "Dimensional wall-mounted logo and wordmark anchoring the sunlit modern institute entrance.",
+        section: "Campus & Environmental",
+        span: "wide"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(11).png",
+        title: "Digital Design Lab Experience",
+        caption: "Clean institute portal & workstation display bringing cohesive identity inside every training lab.",
+        section: "Campus & Environmental",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(14).png",
+        title: "Exterior Pole Banner",
+        caption: "Architectural outdoor fabric banner featuring dynamic diagonal navy & vermilion stripes.",
+        section: "Campus & Environmental",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(13).png",
+        title: "Design Lab Campus Posters",
+        caption: "High-energy dual street posters uniting the emblem with bold typographic 'Design Lab' visuals.",
+        section: "Campus & Environmental",
+        span: "wide"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(4).png",
+        title: "Student Access ID & Lanyard",
+        caption: "Crisp white credential card paired with a navy student band and vibrant vermilion woven lanyard.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(6).png",
+        title: "Curriculum Workbooks Series",
+        caption: "Color-coded printed course manuals (Graphic Design & creative tracks) unified by the brand ribbon wave.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(8).png",
+        title: "Student Welcome Gift Box",
+        caption: "Custom navy & vermilion onboarding kit with debossed hardcover journal and branded pencil pouch.",
+        section: "Student Kit & Merchandise",
+        span: "wide"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(9).png",
+        title: "Embroidered Campus Backpack",
+        caption: "Durable navy and canvas student backpack accented with vermilion pulls and precision embroidered crest.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      },
+      {
+        src: "/Skills%20Tab%20Institue/slide%20(10).png",
+        title: "Embroidered Institute Polo",
+        caption: "Crisp white piqué uniform shirt with tipped navy-vermilion collar and high-density chest embroidery.",
+        section: "Student Kit & Merchandise",
+        span: "half"
+      }
     ],
     featured: true,
-    challenge: "Finlytics needed a high-performance marketing platform to showcase real-time telemetry and convert high-ticket enterprise customers.",
-    solution: "We designed a futuristic dark-mode microsite featuring fluid motion animations, simplified data flow diagrams, and focused benefit-driven sections.",
+    challenge: "Skills Tab Institute needed a modern, credible, and energizing identity that would stand apart from traditional academic emblems and resonate with ambitious creative and tech learners.",
+    solution: "We crafted an interlocking 'STI' ribbon monogram representing continuous skill growth, supported by a complete color system, Montserrat typography guidelines, and cohesive campus-to-merchandise rollout.",
     results: [
-      "+45% increase in trial signup conversion rate",
-      "-20% drop in initial onboarding churn",
-      "Featured across design award platforms for outstanding motion aesthetic"
+      "Unified identity deployed across 14+ campus, print, digital & apparel touchpoints",
+      "Distinctive 3-initial ribbon monogram built for embroidery, 3D signage & screens",
+      "Elevated student pride with branded welcome kits, workbooks, backpacks & uniforms"
     ]
   },
   {

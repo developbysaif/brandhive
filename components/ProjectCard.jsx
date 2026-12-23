@@ -44,10 +44,10 @@ export default function ProjectCard({ project }) {
         </Link>
       </div>
 
-      {/* Hardware Device Render Showcase Card */}
+      {/* Project Showcase Card */}
       <Link
         href={`/projects/${project.slug}`}
-        className="block rounded-[28px] overflow-hidden bg-[#111] border border-zinc-200/80 group-hover:border-[#F6C53C]/80 shadow-md relative aspect-[16/11] group-hover:shadow-[0_16px_40px_rgba(246,197,60,0.12)] transition-all duration-500"
+        className="block rounded-[28px] overflow-hidden bg-[#111] border border-zinc-200/80 group-hover:border-[#F6C53C]/80 shadow-md relative aspect-[3/2] group-hover:shadow-[0_16px_40px_rgba(246,197,60,0.12)] transition-all duration-500"
       >
         <img
           src={project.image}

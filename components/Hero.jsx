@@ -8,14 +8,14 @@ import { ClientTicker } from '@/components/MarqueeTicker';
 
 const heroSlides = [
   {
-    title: "Finlytics",
+    title: "Brandhive Visual Identity",
     slug: "finlytics",
-    image: "/images/project-sensor.jpg"
+    image: "/Brandhive%20Logo%20&%20Mockups/project%20thubnail.png"
   },
   {
-    title: "Atlas Technologies",
+    title: "Skills Tab Institute",
     slug: "atlas-technologies",
-    image: "/images/hero-device.jpg"
+    image: "/Skills%20Tab%20Institue/cover.png"
   },
   {
     title: "Orbital Bank",
@@ -323,7 +323,7 @@ export default function Hero() {
             <div className="absolute top-4 sm:top-6 right-4 sm:right-6 z-20">
               <Link
                 href={`/projects/${heroSlides[heroSlideIdx].slug}`}
-                className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white text-black text-xs sm:text-sm font-semibold hover:bg-[#F6C53C] hover:text-black transition-all shadow-md hover:scale-105"
+                className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full bg-white text-black border border-zinc-200/90 text-xs sm:text-sm font-semibold hover:bg-[#F6C53C] hover:border-[#F6C53C] hover:text-black transition-all shadow-md hover:scale-105"
               >
                 <span>View Project</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
@@ -331,7 +331,7 @@ export default function Hero() {
             </div>
 
             {/* Bottom Preview Image Thumbnails matching screenshot */}
-            <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 flex items-center gap-2 sm:gap-3.5 z-20">
+            <div className="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 flex items-center gap-2 sm:gap-3.5 z-20 p-1.5 rounded-[20px] bg-black/25 backdrop-blur-md border border-white/15">
               {heroSlides.map((slide, idx) => {
                 const isActive = heroSlideIdx === idx;
                 return (
@@ -339,10 +339,10 @@ export default function Hero() {
                     key={slide.slug}
                     type="button"
                     onClick={() => setHeroSlideIdx(idx)}
-                    className={`relative w-16 sm:w-24 md:w-28 aspect-[16/10] rounded-[14px] sm:rounded-[18px] overflow-hidden transition-all duration-300 cursor-pointer ${
+                    className={`relative w-16 sm:w-24 md:w-28 aspect-[3/2] rounded-[12px] sm:rounded-[14px] overflow-hidden transition-all duration-300 cursor-pointer ${
                       isActive
-                        ? 'border-2 border-white ring-2 ring-black/40 shadow-2xl scale-105 opacity-100 z-10'
-                        : 'border border-white/25 opacity-45 hover:opacity-95 hover:scale-[1.03] bg-black/40 backdrop-blur-sm'
+                        ? 'border-2 border-[#F6C53C] ring-2 ring-black/40 shadow-2xl scale-105 opacity-100 z-10'
+                        : 'border border-white/30 opacity-60 hover:opacity-100 hover:scale-[1.03] bg-black/40'
                     }`}
                     aria-label={`Select ${slide.title}`}
                   >
